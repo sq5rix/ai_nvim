@@ -1,6 +1,8 @@
 require("josean.core")
 require("josean.lazy")
 
+vim.opt.runtimepath:prepend("/usr/lib/x86_64-linux-gnu/nvim")
+
 -- Create the three-window layout
 local function create_window_layout(left_margin_size, middle_size, right_margin_size)
   -- Default values if not provided
